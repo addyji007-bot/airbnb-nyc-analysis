@@ -20,7 +20,7 @@ Source: [Kaggle - NYC Airbnb Open Data](link)
    ($50, $100, $150) — suggests price anchoring by hosts.
    ![Price Distribution](images/price_distribution.png)
 
-2. Manhattan has the highest median price (~$135), Bronx the lowest (~$65)
+2. Manhattan has the highest median price (_$135_), Bronx the lowest (_$65_)
    ![Price by Neighborhood](images/price_by_neighborhood.png)
 
 3. **Entire home/apt** and **Private room** dominate listing types; shared rooms are rare.
